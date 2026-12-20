@@ -1,4 +1,9 @@
 **Case Study: Healthcare Patient Tracking Analysis using Power BI**
+
+**Name: Mohana Priya D**
+
+**Reg No.: 212225230182**
+
 **Aim**
 
 To analyze a healthcare patient tracking dataset using Power BI, perform data preparation and exploratory analysis, create suitable calculations and visualizations, and develop an interactive dashboard to support patient monitoring and operational decision-making.
@@ -56,6 +61,7 @@ Create appropriate DAX measures or calculated columns wherever required for the 
 
 
 **Output**
+<img width="1058" height="568" alt="image" src="https://github.com/user-attachments/assets/401b7025-4bcd-498e-9b96-a1d0999891ed" />
 
 **Result**
 Thus, the healthcare patient tracking data was successfully analyzed using Power BI, and an interactive dashboard was developed to identify important patient patterns, cases requiring attention, and operational insights for healthcare management.
